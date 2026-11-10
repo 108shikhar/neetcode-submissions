@@ -1,4 +1,4 @@
-# NeetCode Solutions — @108shikhar
+# NeetCode Solutions — @shikhar-BHU108
 
 > Synced automatically from [NeetCode.io](https://neetcode.io) · Repository: `neetcode-submissions`
 
